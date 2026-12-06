@@ -1,7 +1,7 @@
 {
- "versionCode": 10,
- "versionName": "1.4.0",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/station-updates/main/TrainStation-1.4.0.apk",
- "sha256": "ac97c5c20ff34de4b30b73e76e288fd1a16b6dddcafd21c67e135f456f689103",
- "notes": "ناظر المحطة، وردية تمان قطارات، اختيار رصيف وتعارضات وتأخير. والوردية في الضلمة، الكهربا تقطع في نص الوردية وتختار الرصيف بالودن وتشغّل المولد."
+ "versionCode": 11,
+ "versionName": "1.4.1",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/station-updates/main/TrainStation-1.4.1.apk",
+ "sha256": "cdefe378505bff5ecd33a783243c5f03c6542df185878e46c24ed6d07e6fc0b4",
+ "notes": "تم إصلاح مشكلة تحديد الوجهة والتزويد بالوقود في قطارات الركاب."
 }
