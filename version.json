@@ -1,7 +1,7 @@
 {
- "versionCode": 9,
- "versionName": "1.3.5",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/station-updates/main/TrainStation-1.3.5.apk",
- "sha256": "27ff13e0e8224b88501c6decfa46714ed7f077aa069a84adca78a579cea3c63d",
- "notes": "تحديث 1.3.5: تم تجديد أصوات القطارات. قطارات الركاب بأصوات مترو حديث، محرك كهربائي وطقطقة عجلات يزيدان في السرعة والطبقة مع السرعة. قطارات البضائع تحتفظ بأصوات طقطقة السكة."
+ "versionCode": 10,
+ "versionName": "1.4.0",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/station-updates/main/TrainStation-1.4.0.apk",
+ "sha256": "ac97c5c20ff34de4b30b73e76e288fd1a16b6dddcafd21c67e135f456f689103",
+ "notes": "ناظر المحطة، وردية تمان قطارات، اختيار رصيف وتعارضات وتأخير. والوردية في الضلمة، الكهربا تقطع في نص الوردية وتختار الرصيف بالودن وتشغّل المولد."
 }
