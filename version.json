@@ -1,7 +1,7 @@
 {
- "versionCode": 10,
- "versionName": "1.4.1",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/station-updates/main/TrainStation-1.4.1.apk",
- "sha256": "cdefe378505bff5ecd33a783243c5f03c6542df185878e46c24ed6d07e6fc0b4",
- "notes": "تم إصلاح مشكلة تحديد الوجهة والتزويد بالوقود في قطارات الركاب."
+ "versionCode": 13,
+ "versionName": "1.4.3",
+ "apkUrl": "https://github.com/station-sim-dev-hub/station-updates/releases/download/v1.4.3/TrainStation-1.4.3.apk",
+ "sha256": "8aec64492f70b80b220983b9947f6b9def498dbf49f525209c087a86f563a8bf",
+ "notes": "اتصلح شرط المغادرة: القطر بقى يقدر يغادر بعد ما تحدد وجهته وتخلّص التحضير والتزويد بالوقود."
 }
