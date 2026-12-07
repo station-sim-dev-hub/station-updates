@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "1.4.3",
- "apkUrl": "https://github.com/station-sim-dev-hub/station-updates/releases/download/v1.4.3/TrainStation-1.4.3.apk",
- "sha256": "8aec64492f70b80b220983b9947f6b9def498dbf49f525209c087a86f563a8bf",
- "notes": "اتصلح شرط المغادرة: القطر بقى يقدر يغادر بعد ما تحدد وجهته وتخلّص التحضير والتزويد بالوقود."
+ "versionCode": 14,
+ "versionName": "1.4.4",
+ "apkUrl": "https://github.com/station-sim-dev-hub/station-updates/releases/download/v1.4.4/TrainStation-1.4.4.apk",
+ "sha256": "1a1adeb44f233b396c1b9f34cc46dfff1fac4352344c16510896c617c176c4b0",
+ "notes": "اتصلح جدول اليوم: القطارات بقت موزعة على اليوم كله لحد حوالي ١٠ مساءً، والقفزة التلقائية بقت ١٥ دقيقة بدل ٦٠ عشان اليوم مايتحرقش. ولو عطل إشارات علّق قطر، بيوصل بعد ٩٠ دقيقة على الأكثر والعطل بيتشال لوحده، وشاشة الأرصفة بقت تقول لما اليوم يخلص وفيها زرار التقرير."
 }
