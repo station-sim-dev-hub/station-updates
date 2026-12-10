@@ -1,7 +1,7 @@
 {
- "versionCode": 14,
- "versionName": "1.4.4",
- "apkUrl": "https://github.com/station-sim-dev-hub/station-updates/releases/download/v1.4.4/TrainStation-1.4.4.apk",
- "sha256": "1a1adeb44f233b396c1b9f34cc46dfff1fac4352344c16510896c617c176c4b0",
- "notes": "اتصلح جدول اليوم: القطارات بقت موزعة على اليوم كله لحد حوالي ١٠ مساءً، والقفزة التلقائية بقت ١٥ دقيقة بدل ٦٠ عشان اليوم مايتحرقش. ولو عطل إشارات علّق قطر، بيوصل بعد ٩٠ دقيقة على الأكثر والعطل بيتشال لوحده، وشاشة الأرصفة بقت تقول لما اليوم يخلص وفيها زرار التقرير."
+  "versionCode": 15,
+  "versionName": "1.4.5",
+  "apkUrl": "https://github.com/station-sim-dev-hub/station-updates/releases/download/v1.4.5/TrainStation-1.4.5.apk",
+  "sha256": "7f9c7602131ac0acf9e0af3d58ccde0b87267c153f8398a7651719199d0a33df",
+  "notes": "أصوات الركاب جوه الكابينة، ومِسطرة في الإعدادات اسمها «صوت كلام الركاب» توطّي صوتهم، والقطر بقى ماشي مستمر من غير وقفة لوحده؛ وحجم التحديث بقى أكبر (حوالي ٩ ميجا) لأن الأصوات بقت جوه البرنامج."
 }
