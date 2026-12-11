@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.4.5",
-  "apkUrl": "https://github.com/station-sim-dev-hub/station-updates/releases/download/v1.4.5/TrainStation-1.4.5.apk",
-  "sha256": "7f9c7602131ac0acf9e0af3d58ccde0b87267c153f8398a7651719199d0a33df",
-  "notes": "أصوات الركاب جوه الكابينة، ومِسطرة في الإعدادات اسمها «صوت كلام الركاب» توطّي صوتهم، والقطر بقى ماشي مستمر من غير وقفة لوحده؛ وحجم التحديث بقى أكبر (حوالي ٩ ميجا) لأن الأصوات بقت جوه البرنامج."
+  "versionCode": 16,
+  "versionName": "1.4.6",
+  "apkUrl": "https://github.com/station-sim-dev-hub/station-updates/releases/download/v1.4.6/TrainStation-1.4.6.apk",
+  "sha256": "c3462852973b16a16f24849840775347366821e9802f8b0e6925a6b701e4f818",
+  "notes": "صوت الموتور بقى مستمر، وكل قطر ليه صوته، وصوت الباب بقى أقصر."
 }
